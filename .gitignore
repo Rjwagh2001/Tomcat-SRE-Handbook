@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.class
+target/
+.env
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+evidence/private/
